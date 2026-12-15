@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
+  <!-- Google Analytics 4: public marketing pages -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5393E8BT67"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-5393E8BT67');
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());
+gtag('config','G-5393E8BT67',{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(a)gtag('event','quote_email_click',{send_to:'G-5393E8BT67',page_location:location.origin+location.pathname});});
 </script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Custom Cardboard Chairs for Events &amp; Promotions | Box Chairs</title>
